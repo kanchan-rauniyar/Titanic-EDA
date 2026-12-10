@@ -15,4 +15,4 @@ The analysis suggests that gender, passenger class, fare, and family size were a
 
 Python libraries such as Pandas, NumPy, Matplotlib, and Seaborn helped explore the dataset, handle missing values, calculate statistics, and create visualizations.
 
-This project demonstrates practical skills in data cleaning, exploratory data analysis, statistical analysis, and data visualization.
+This project demonstrates practical skills in data cleaning, exploratory data analysis, statistical analysis, and data visualization. echo ## GitHub Collabration Practice echo This section was added to practise GitHub Pull Requests.
